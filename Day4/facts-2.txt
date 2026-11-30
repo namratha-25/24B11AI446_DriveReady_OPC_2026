@@ -1,0 +1,20 @@
+Sweet Crumbs is a home bakery that bakes to order.
+The menu has three items: plum cake, chocolate cake and cupcakes.
+A plum cake costs Rs 500.
+A chocolate cake costs Rs 650.
+A cupcake costs Rs 80.
+We sell only plum cake, chocolate cake and cupcakes.
+Regular orders need 24 hours' notice.
+Photo cakes and custom designs need 48 hours' notice.
+All our cakes have eggless versions at the same price.
+Plum cake contains nuts and dried fruit. Cupcakes and chocolate cake are nut-free.
+We deliver within 5 km of the bakery. Delivery is Rs 50, free for orders above Rs 1,000.
+We accept UPI and cash. Orders above Rs 1,000 need a 50% advance by UPI.
+Cancellation is free up to 12 hours before pickup. After that, the advance is not refunded.
+Pickup is during opening hours: Monday to Saturday 9 am to 8 pm, Sunday 10 am to 6 pm.
+Keep cakes in the fridge and eat them within 3 days.
+A message on the cake is free, up to 20 letters.
+Candles are free with every cake.
+Bulk-order discounts need the owner's approval.
+The store address, buying in person, and wrong-delivery complaints are not decided yet. Check with the owner.
+Delivery to places farther than 5 km, such as Kakinada, is not decided yet. Check with the owner.

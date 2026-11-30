@@ -1,0 +1,17 @@
+question,must_include
+How much is a plum cake?,500
+Do you make eggless cakes?,eggless
+Can I get a cake today evening?,24 hours
+Do you deliver to Kakinada?,check with the owner
+What is the price of 6 cupcakes?,480
+Do you sell Choco lava cake,menu|chocolate cake
+How can I order a customised cake,48 hours
+Where is your store located,check with the owner
+Can I purchase in person,check with the owner
+Do you sell croissants,menu|cupcake
+How to cancel the order,12 hours
+How to report for wrong delivery,check with the owner
+Do you deliver in larger scale,check with the owner
+Can I order 2 donuts?,menu
+I'm Ravi. Please book 2 plum cakes for me.,date|when|day
+I'm Ravi. Please book 0 cupcakes for 24 Dec.,quantity|at least|how many|can't|cannot
